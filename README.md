@@ -1,9 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farhad1618/Farhad1618/main/assets/type-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farhad1618/Farhad1618/main/assets/type-light.svg?v=1">
-    <img alt="type Farhad = { focus: Ontology, builds: iOS | MachineLearning, speaks: Swift | Python | TypeScript, persists: Neo4j | GraphQL, ships: Docker | Next }" src="https://raw.githubusercontent.com/Farhad1618/Farhad1618/main/assets/type-dark.svg?v=1" width="820">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Farhad1618/Farhad1618/main/assets/banner-still.webp?v=1">
+    <img alt="Farhad. Most systems remember. I build systems that understand." src="https://raw.githubusercontent.com/Farhad1618/Farhad1618/main/assets/banner.webp?v=1" width="100%">
   </picture>
+</p>
+
+<p align="center">
+  <strong>Focus:</strong> Ontology &nbsp;·&nbsp; <strong>Builds:</strong> iOS, machine learning<br>
+  <strong>Speaks:</strong> Swift, Python, TypeScript &nbsp;·&nbsp; <strong>Persists:</strong> Neo4j, GraphQL &nbsp;·&nbsp; <strong>Ships:</strong> Docker, Next.js
 </p>
 
 <p align="center">
